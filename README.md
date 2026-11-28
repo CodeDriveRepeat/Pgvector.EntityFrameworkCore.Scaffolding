@@ -318,3 +318,5 @@ No code changes are required in your project — just adding the NuGet package r
 ## License
 
 MIT
+
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/Pgvector.EntityFrameworkCore.Scaffolding)
